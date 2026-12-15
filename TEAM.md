@@ -1,11 +1,17 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Cá nhân — Nguyễn Tiến Đạt (MSHV đầy đủ: `2A202603452`, làm cá nhân theo cho phép của giảng viên)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): `DAT_2A202603452`
+
+> Ghi chú: Làm bài cá nhân và kiêm đủ 5 vai `P1–P5`. Cột MSHV ghi phần chữ số `202603452` (từ `2A202603452`, chữ số cuối `2` → lát cắt `new_policy`) theo đúng quy ước của `run.py submit-check`, trỏ về cùng một tệp phân tích cá nhân `submission/INDIVIDUAL/202603452.md`.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Tiến Đạt | 202603452 | P1 | Trưởng hợp đồng: viết `starter/contracts.py`, kiểm 5 ranh giới × 3 loại ca (CP1) |
+| Nguyễn Tiến Đạt | 202603452 | P2 | Trưởng đo: viết `starter/full_chain.py`, `starter/compare.py`, thống kê pass^k, CI, McNemar (CP2, CP4) |
+| Nguyễn Tiến Đạt | 202603452 | P3 | Trưởng quy lỗi: viết `starter/attribution.py`, lập bảng nhãn lỗi và thứ tự sửa (CP3) |
+| Nguyễn Tiến Đạt | 202603452 | P4 | Trưởng sửa sản phẩm: sửa B1–B5, ca biên T1–T5 và ST2 trong `product/*.py` (CP4) |
+| Nguyễn Tiến Đạt | 202603452 | P5 | Trưởng hồ sơ và demo: viết `starter/readiness.py`, `READINESS.md`, `REPORT.md`, `DEMO_SCRIPT.md`, tag nộp (CP0, CP5, CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
